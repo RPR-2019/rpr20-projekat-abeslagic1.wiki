@@ -9,3 +9,15 @@ Tema od prosle godine: Upravljanje Skladistima
 7. Da li imate neku odredzenu zelju za izgled aplikacije, odredzena boja pozadine ili odredzena pozicija prozora i dugmadi?
 8. Da li treba voditi evidenciju o popunjenosti skladista i o korisnicima u tom skladistu?
 9. Da li su skladista definirana odredjenom kolicinom robe, tj. da li se moze uzeti univerzalna jedinica za kolicinu robe u skladistu (npr. da skladiste kapaciteta 5000 jedinica moze primitei 3000kg brasna, 1500 litara mlijeka i 500 jastuka)?
+
+Odgovori na pitanja:
+
+1. Aplikacija je namijenjena za jednu firmu.
+2. Aplikacija treba da bude univerzalna, odnosno da odgovara bilo kojoj vrsti skladišta. Samim tim, potrebno je omogućiti dodavanje proizvoljnih artikala i kategorija.
+3. Kako je aplikacija pravljena za jednu firmu, administrator koji upravlja velikim dijelom aplikacije ima puni pristup podacima. Osim administratora, ograničena prava imaju i ostali zaposlenici skladišta i te firme, kako bi imali uvid u vrstu i količinu artikala koji se nalaze u skladištu.
+4. Različiti prozori se otvaraju za administratora i ostale korisnike. Administrator ima potpuni pristup svim podacima i također mogućnost dodavanja, brisanja, editovanja i bilo kojih manipulacija. Ostali korisnici imaju mogućnost pretraživanja, sortiraja i filtriranja artikala po raznim kriterijima. Razmislite i o sekciji za naručivanje proizvoda čija količina je dostigla neki minimum.
+5. Da, treba omogućiti unos robe u skladište, brisanje robe iz skladišta, pregled robe itd.
+6. Da.
+7. Izgled ostavljam Vama na izbor.
+8. Da.
+9. Da, skladišta trebaju biti ograničena na neki način. 
